@@ -1,0 +1,10 @@
+{
+  "name": "课时簿 - 本地学员管理",
+  "short_name": "课时簿",
+  "description": "离线管理学员档案与课程课时",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f3ed",
+  "theme_color": "#f5f3ed",
+  "lang": "zh-CN"
+}

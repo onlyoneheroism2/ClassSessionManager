@@ -1,0 +1,31 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "cn.aifly.classnotes"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "cn.aifly.classnotes"
+        minSdk 24
+        targetSdk 35
+        versionCode 7
+        versionName "1.0.6"
+    }
+
+    buildTypes {
+        debug {
+            applicationIdSuffix ".debug"
+            versionNameSuffix "-debug"
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+
+}
+
+dependencies {
+    implementation "androidx.webkit:webkit:1.12.1"
+}
